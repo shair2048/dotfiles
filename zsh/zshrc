@@ -1,3 +1,5 @@
+fastfetch
+
 # Enable Powerlevel10k instant prompt. Should stay close to the top of ~/.zshrc.
 # Initialization code that may require console input (password prompts, [y/n]
 # confirmations, etc.) must go above this block; everything else may go below.
@@ -120,6 +122,8 @@ source $ZSH/oh-my-zsh.sh
 
 export PATH="$HOME/.local/bin:$PATH"
 
+export PATH="$PATH":"$HOME/.pub-cache/bin"
+
 # ChiaSeGPU configuration
 export ANTHROPIC_BASE_URL="https://llm.chiasegpu.vn"
 export ANTHROPIC_AUTH_TOKEN="sk-c065db81b1b806e54301cc8bc2ff0b8a82e9cce563330aef212957ed2322614e"
@@ -132,3 +136,8 @@ export PATH="$PATH:$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform
 #THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
 export SDKMAN_DIR="$HOME/.sdkman"
 [[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
+
+source <(fzf --zsh)
+eval "$(zoxide init zsh)"
+
+alias bundletool='java -jar ~/development/tools/bundletool/bundletool.jar'
