@@ -1,0 +1,12 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "lsp": true,
+  "mcp": {
+    "servers": {
+      "GitLab": {
+        "type": "remote",
+        "url": "https://gitlab.dst-solution.com/api/v4/mcp"
+      }
+    }
+  }
+}
